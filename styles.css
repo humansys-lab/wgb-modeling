@@ -32,3 +32,9 @@
 /* In-page navigation: keep section headings below the sticky header, which is taller when the nav wraps */
 @media(max-width:980px){section[id]{scroll-margin-top:40px}}
 @media(max-width:640px){section[id]{scroll-margin-top:96px}}
+
+/* Post-event state: registration closed */
+.nav .nav-closed{padding:8px 14px;border:1px solid #c9d3df;border-radius:8px;background:#f1f4f8;color:#506176;font-size:.88rem;font-weight:700}
+.event-notice{background:#f1f4f8;border-top:1px solid #d8e3f0;border-bottom:1px solid #d8e3f0;padding:16px 0;color:#33475e;font-size:.95rem}
+.event-notice p{margin:0}
+@media(max-width:640px){.nav .nav-closed{padding:5px 10px;font-size:.8rem}}
